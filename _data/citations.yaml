@@ -2265,6 +2265,20 @@
   orcid: 0000-0002-2762-7001
   plugin: orcid.py
   file: orcid.yaml
+- id: doi:10.1109/ACCESS.2026.3757028
+  title: Semi-Supervised Multimodal Object Detection for Basal Stem Rot in Oil Palm
+    Using UAV Multispectral and LiDAR Data
+  authors:
+  - Desta Sandya Prasvita
+  - Heri Santoso
+  - Dina Chahyati
+  - Aniati Murni Arymurthy
+  publisher: IEEE Access
+  date: '2026-01-01'
+  link: https://doi.org/hct669
+  orcid: 0000-0002-2762-7001
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.26555/jiteki.v10i2.28890
   title: A Hybrid CNN-SVR for Airfoil Aerodynamic Coefficient Prediction
   authors:
